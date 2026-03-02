@@ -1,0 +1,10 @@
+{
+    "name": "ratsugo/stocksourceevents",
+    "description": "Stock source events module for OXID",
+    "type": "oxid-module",
+    "autoload": {
+        "psr-4": {
+            "Ratsugo\\StockSourceEvents\\": "./"
+        }
+    }
+}
